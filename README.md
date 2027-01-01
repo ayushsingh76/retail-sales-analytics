@@ -20,8 +20,6 @@ An end-to-end Retail Sales Analytics project using Python, Pandas and NumPy to a
 - Pandas
 - NumPy
 - Jupyter Notebook
-- Matplotlib
-- Seaborn
 
 ## 📁 Project Structure
 
